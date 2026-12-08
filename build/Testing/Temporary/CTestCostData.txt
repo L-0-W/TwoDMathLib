@@ -1,0 +1,3 @@
+LogicTestPoints 7 0.000324871
+VisualTestPoints 7 0.844931
+---

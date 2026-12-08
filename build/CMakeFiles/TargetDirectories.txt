@@ -1,0 +1,17 @@
+/home/low/2d_math_lib/build/CMakeFiles/TwoDMathStatic.dir
+/home/low/2d_math_lib/build/CMakeFiles/TwoDMathShared.dir
+/home/low/2d_math_lib/build/CMakeFiles/test.dir
+/home/low/2d_math_lib/build/CMakeFiles/edit_cache.dir
+/home/low/2d_math_lib/build/CMakeFiles/rebuild_cache.dir
+/home/low/2d_math_lib/build/tests/CMakeFiles/test.dir
+/home/low/2d_math_lib/build/tests/CMakeFiles/edit_cache.dir
+/home/low/2d_math_lib/build/tests/CMakeFiles/rebuild_cache.dir
+/home/low/2d_math_lib/build/tests/logic/test_points/CMakeFiles/test_logic_points.dir
+/home/low/2d_math_lib/build/tests/logic/test_points/CMakeFiles/test.dir
+/home/low/2d_math_lib/build/tests/logic/test_points/CMakeFiles/edit_cache.dir
+/home/low/2d_math_lib/build/tests/logic/test_points/CMakeFiles/rebuild_cache.dir
+/home/low/2d_math_lib/build/tests/visual/test_points/CMakeFiles/Tigr.dir
+/home/low/2d_math_lib/build/tests/visual/test_points/CMakeFiles/test_visual_points.dir
+/home/low/2d_math_lib/build/tests/visual/test_points/CMakeFiles/test.dir
+/home/low/2d_math_lib/build/tests/visual/test_points/CMakeFiles/edit_cache.dir
+/home/low/2d_math_lib/build/tests/visual/test_points/CMakeFiles/rebuild_cache.dir

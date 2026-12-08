@@ -1,0 +1,21 @@
+
+{
+    "cmake.useCMakePresets": "always",
+    "cmake.configureOnOpen": true,
+    "cmake.buildBeforeRun": true,
+
+    "clangd.arguments": [
+        "--compile-commands-dir=${workspaceFolder}/build",
+        "--background-index",
+        "--clang-tidy"
+    ],
+
+    "C_Cpp.intelliSenseEngine": "disabled",
+    "C_Cpp.autocomplete": "disabled",
+
+    "files.associations": {
+        "*.h": "cpp"
+    },
+    "cmake.sourceDirectory": "/wsl.localhost/archlinux/home/low/2d_math_lib/tests",
+    "cmake.ignoreCMakeListsMissing": true
+}

@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/low/2d_math_lib/build/cmake_install.cmake",
+		"/home/low/2d_math_lib/build/tests/cmake_install.cmake",
+		"/home/low/2d_math_lib/build/tests/logic/test_points/cmake_install.cmake",
+		"/home/low/2d_math_lib/build/tests/visual/test_points/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

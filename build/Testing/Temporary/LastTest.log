@@ -1,0 +1,35 @@
+Start testing: Dec 08 15:58 -03
+----------------------------------------------------------
+1/2 Testing: LogicTestPoints
+1/2 Test: LogicTestPoints
+Command: "/home/low/2d_math_lib/build/tests/logic/test_points/test_logic_points"
+Directory: /home/low/2d_math_lib/build/tests/logic/test_points
+"LogicTestPoints" start time: Dec 08 15:58 -03
+Output:
+----------------------------------------------------------
+Ola Mundo
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"LogicTestPoints" end time: Dec 08 15:58 -03
+"LogicTestPoints" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/2 Testing: VisualTestPoints
+2/2 Test: VisualTestPoints
+Command: "/home/low/2d_math_lib/build/tests/visual/test_points/test_visual_points"
+Directory: /home/low/2d_math_lib/build/tests/visual/test_points
+"VisualTestPoints" start time: Dec 08 15:58 -03
+Output:
+----------------------------------------------------------
+X:15 | Y:5
+<end of output>
+Test time =   5.91 sec
+----------------------------------------------------------
+Test Passed.
+"VisualTestPoints" end time: Dec 08 15:59 -03
+"VisualTestPoints" time elapsed: 00:00:05
+----------------------------------------------------------
+
+End testing: Dec 08 15:59 -03
